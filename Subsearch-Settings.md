@@ -1,8 +1,12 @@
 #### Tab - Languages
 
+In this tab, you can choose the language for the subtitles you want to download.
+
 - Pick subtitle language.
 
 #### Tab - Search options
+
+In this tab, you can configure the following options:
 
 - `Search providers`: What websites to search for subtitles on.
 - `Subtitle type`: Only download hearing-impaired subtitles, non-hearing-impaired subtitles, or both if both are either checked/unchecked.
@@ -10,6 +14,8 @@
 - `Rename best match`: Rename the .srt file that most closely matches the filename and keep it in the folder were the media file can be found (makes eg MPC-HC auto load the sub).
 
 #### Tab - Application settings
+
+In this tab, you can customize the following settings:
 
 - `File extensions`: Decide which files 'Subsearch' appears on in the context-menu.
 - `Context menu`: Remove/Add 'Subsearch' from the context-menu (and registry).
