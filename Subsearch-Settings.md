@@ -4,10 +4,10 @@
 
 #### Tab - Search options
 
--` Search providers`: What websites to search for subtitles on.
--` Subtitle type`: Only download hearing-impaired subtitles, non-hearing-impaired subtitles, or both if both are either checked/unchecked.
--` Search threshold`: How closely the release name has to match with the found subtitle name, 100% would download everything.
--` Rename best match`: Rename the .srt file that most closely matches the filename and keep it in the folder were the media file can be found (makes eg MPC-HC auto load the sub).
+- `Search providers`: What websites to search for subtitles on.
+- `Subtitle type`: Only download hearing-impaired subtitles, non-hearing-impaired subtitles, or both if both are either checked/unchecked.
+- `Search threshold`: How closely the release name has to match with the found subtitle name, 100% would download everything.
+- `Rename best match`: Rename the .srt file that most closely matches the filename and keep it in the folder were the media file can be found (makes eg MPC-HC auto load the sub).
 
 #### Tab - Application settings
 
