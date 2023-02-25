@@ -1,10 +1,6 @@
-Every release has a attached virustotal analysis of the compiled code for transparency reasons.
+To maintain transparency, each release of Subsearch includes a VirusTotal analysis of the compiled code. False positives have been identified in the past, such as `Trojan.PSW.Python.iv`, `Trojan.Stealer.Win32.29558`, T`rojan.Win32.Save.a`, and `Trojan.Generic.hhkmb`. While efforts have been made to remove these false positives, they may still be present due to the lack of a code signature.
 
-There are a few false positives, like `Trojan.PSW.Python.iv`, `Trojan.Stealer.Win32.29558`, `Trojan.Win32.Save.a`, `Trojan.Generic.hhkmb` etc.
 
-I have done my best to remove them, but there will probably always be false positives for as long as I don't have a code signature (which would cost money I'm not willing to spend at the moment)
+If you are unsure whether these are false positives, you can review the source code on Github. If you wish to compile the code yourself, refer to the [setup.py](https://github.com/vagabondHustler/subsearch/blob/main/setup.py), [pyproject.toml](https://github.com/vagabondHustler/subsearch/blob/main/pyproject.toml), and [release.yml](https://github.com/vagabondHustler/subsearch/blob/main/.github/workflows/release.yml) files in the Subsearch repository. 
 
-If you are unsure if they really are false positives (which you should be), the source code is always available here on github to be read.
-If you want to compile the code yourself, all the information you need to pass into cx_Freeze can be found in the [setup.py](https://github.com/vagabondHustler/subsearch/blob/main/setup.py), [pyproject.toml](https://github.com/vagabondHustler/subsearch/blob/main/pyproject.toml) files and the workflow file [release.yml](https://github.com/vagabondHustler/subsearch/blob/main/.github/workflows/release.yml) under job `build-and-publish` name `Build executable`.
-
-Also see [README - Source](https://github.com/vagabondHustler/subsearch#src), and the offical [cx_Freeze documentation](https://cx-freeze.readthedocs.io/en/latest/setup_script.html)
+For more information, refer to the README - [Source](https://github.com/vagabondHustler/subsearch#src) section of the Subsearch Github repository and the official cx_Freeze [documentation](https://cx-freeze.readthedocs.io/en/latest/setup_script.html).
