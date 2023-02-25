@@ -1,0 +1,1 @@
+Start the Command Prompt and paste the following `reg delete HKEY_CURRENT_USER\Software\Classes\*\shell\Subsearch /f` and press Enter.
