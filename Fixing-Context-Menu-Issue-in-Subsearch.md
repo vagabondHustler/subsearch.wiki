@@ -1,3 +1,5 @@
+_As of 2.32.0 this is no longer an issue._
+
 If you have uninstalled or changed the installation directory from a previous version, you may need to manually delete the context menu.
 
 To do so, follow these steps:
@@ -9,4 +11,4 @@ To do so, follow these steps:
   - `reg delete HKEY_CURRENT_USER\Software\Classes\*\shell\0.Subsearch /f`
 - Press Enter.
 
-Note: This issue will be fixed in a future update. I'm currently researching how to register a file type for a new application.
+~~Note: This issue will be fixed in a future update. I'm currently researching how to register a file type for a new application.~~ 
