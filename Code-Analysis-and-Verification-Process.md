@@ -1,4 +1,4 @@
-To maintain transparency, each release of Subsearch includes a VirusTotal analysis of the compiled code. 
+To maintain transparency, each non pre-release of Subsearch includes a VirusTotal analysis of the compiled code. 
 
 False positives have been identified in the past, such as `Trojan.PSW.Python.iv`, `Trojan.Stealer.Win32.29558`, T`rojan.Win32.Save.a`, and `Trojan.Generic.hhkmb`. While efforts have been made to remove these false positives, they may still be present due to the lack of a code signature.
 
